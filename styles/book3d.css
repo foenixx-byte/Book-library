@@ -1,0 +1,143 @@
+.book {
+    position: absolute;
+    left: 0;
+    top: 0;
+    cursor: grab;
+    transform-style: preserve-3d;
+    outline-offset: 8px;
+}
+
+.book:active {
+    cursor: grabbing;
+}
+
+.b3d {
+    width: 100%;
+    height: 100%;
+    transform-style: preserve-3d;
+}
+
+.face {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: var(--w);
+    height: var(--h);
+    margin-left: calc(var(--w) / -2);
+    margin-top: calc(var(--h) / -2);
+    backface-visibility: hidden;
+}
+
+.front {
+    transform: translateZ(calc(var(--d) / 2)) rotateY(calc(var(--open) * -158deg));
+    transform-origin: left;
+    transform-style: preserve-3d;
+    border-radius: 2px 5px 5px 2px;
+}
+
+.cv,
+.inside {
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    backface-visibility: hidden;
+}
+
+.cv {
+    background: var(--cover);
+    overflow: hidden;
+}
+
+.cv img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.cv::before {
+    content: '';
+    position: absolute;
+    left: 3.2%;
+    width: 1.6%;
+    height: 100%;
+    background: linear-gradient(90deg, #0003, #fff5, #0001);
+    z-index: 1;
+}
+
+.cv::after {
+    content: '';
+    position: absolute;
+    inset: -50%;
+    background: linear-gradient(115deg, transparent 35%, #fff8 50%, transparent 65%);
+    mix-blend-mode: soft-light;
+    transform: translateX(var(--gx));
+}
+
+.inside {
+    background: var(--end);
+    transform: rotateY(180deg);
+}
+
+.page1 {
+    background: #fbf8f1;
+    transform: translateZ(calc(var(--d) / 2 - 1.5px));
+    padding: 12% 10%;
+    box-shadow: inset 9px 0 12px #0002;
+    font-size: calc(var(--w) * 0.048);
+    overflow: hidden;
+}
+
+.page1 h2 {
+    font: 600 calc(var(--w) * 0.11) / 1.05 'Inter Tight';
+    margin: 12% 0;
+}
+
+.page1 p {
+    line-height: 1.55;
+}
+
+.back {
+    background: var(--spine);
+    transform: translateZ(calc(var(--d) / -2)) rotateY(180deg);
+}
+
+.spine {
+    width: var(--d);
+    margin-left: calc(var(--d) / -2);
+    background: linear-gradient(90deg, #fff2, #0002), var(--spine);
+    transform: rotateY(-90deg) translateZ(calc(var(--w) / 2));
+    font-size: 9px;
+    writing-mode: vertical-rl;
+    text-align: center;
+    overflow: hidden;
+    white-space: nowrap;
+}
+
+.edge {
+    width: var(--d);
+    margin-left: calc(var(--d) / -2);
+    background: repeating-linear-gradient(90deg, #e6dfce 0 1px, #faf6eb 1px 2px);
+    transform: rotateY(90deg) translateZ(calc(var(--w) / 2 - 1px));
+}
+
+.top,
+.bottom {
+    height: var(--d);
+    margin-top: calc(var(--d) / -2);
+    background: repeating-linear-gradient(#e6dfce 0 1px, #faf6eb 1px 2px);
+    transform: rotateX(90deg) translateZ(calc(var(--h) / 2));
+}
+
+.bottom {
+    transform: rotateX(-90deg) translateZ(calc(var(--h) / 2));
+}
+
+.shadow {
+    position: absolute;
+    width: 90%;
+    height: 85%;
+    background: rgba(58, 44, 28, 0.34);
+    filter: blur(16px);
+    transform: translate(10px, 30px);
+    z-index: -1;
+}

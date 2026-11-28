@@ -1,0 +1,112 @@
+@media (max-width: 759px) {
+    header {
+        top: 20px;
+        left: 18px;
+        right: 18px;
+    }
+
+    .count,
+    .hint {
+        display: none;
+    }
+
+    .shelf {
+        font-size: 10px;
+        padding: 10px;
+    }
+
+    .topmiddle {
+        gap: 18px;
+    }
+
+    .search {
+        width: 280px;
+    }
+
+    .searchbox {
+        margin-top: 10px;
+    }
+
+    .brand {
+        font-size: 23px;
+    }
+
+    .hero {
+        top: 39%;
+    }
+
+    .hero h1 {
+        font-size: 10.2vw;
+    }
+
+    .hero p {
+        font-size: 11px;
+        padding: 0 35px;
+    }
+
+    .chips {
+        gap: 4px;
+    }
+
+    .chips button {
+        font-size: 9px;
+        padding: 7px 9px;
+    }
+
+    .switch {
+        left: 50%;
+        right: auto;
+        transform: translateX(-50%);
+        bottom: 18px;
+    }
+
+    .panel {
+        left: 7%;
+        top: auto;
+        bottom: 80px;
+        transform: none;
+        width: 86%;
+        max-width: none;
+    }
+
+    .panel h2 {
+        font-size: 32px;
+        margin: 9px 0;
+    }
+
+    .panel .note,
+    .edition-info {
+        display: none;
+    }
+
+    .meta {
+        margin: 12px 0;
+        padding: 12px 0;
+    }
+
+    .actions {
+        margin-top: 12px;
+    }
+
+    .author {
+        margin: 0;
+    }
+
+    .close {
+        left: 15px;
+        top: 85px;
+    }
+
+    .nav {
+        bottom: 20px;
+    }
+
+    .results {
+        width: 280px;
+    }
+
+    #toast {
+        bottom: 70px;
+        white-space: nowrap;
+    }
+}

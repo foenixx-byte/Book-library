@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Folio Room — A library for curious minds</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Inter+Tight:wght@500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./styles/tokens.css">
+    <link rel="stylesheet" href="./styles/header.css">
+    <link rel="stylesheet" href="./styles/stage.css">
+    <link rel="stylesheet" href="./styles/book3d.css">
+    <link rel="stylesheet" href="./styles/panel.css">
+    <link rel="stylesheet" href="./styles/responsive.css">
+</head>
+
+<body>
+    <header>
+        <span class="count">12 curated design books · Open Library</span>
+        <div class="topmiddle">
+            <div class="brand">Folio<br>Room</div>
+            <div class="searchbox">
+                <label class="search">
+                    ⌕
+                    <input id="search" placeholder="Search design books, authors, ISBN" aria-label="Search books"
+                        autocomplete="off">
+                    <kbd>/</kbd>
+                </label>
+                <div id="results" class="results" hidden></div>
+            </div>
+        </div>
+        <button class="shelf" id="shelf">My Shelf <span id="counter">0</span></button>
+        <div id="saved" class="saved" hidden></div>
+    </header>
+
+    <main id="stage" aria-label="Interactive book library"></main>
+
+    <section class="hero">
+        <h1>
+            One Shelf for<br>
+            Every <button class="mini" aria-label="Shuffle books"><img alt="" id="miniImg"></button>
+            Curious Mind.
+        </h1>
+        <p>A digital library of design books for curious creatives.</p>
+        <button class="black cta">View Collections <span>↗</span></button>
+        <div class="chips"></div>
+    </section>
+
+    <span class="hint">Drag to throw · Scroll to spin · Click to open</span>
+
+    <div class="switch">
+        <button class="active" data-layout="orbit">Orbit</button>
+        <button data-layout="grid">Grid</button>
+    </div>
+
+    <aside class="panel" hidden></aside>
+    <button class="close black" aria-label="Close book" hidden>×</button>
+    <div class="nav" hidden>
+        <button aria-label="Previous book">←</button>
+        <button aria-label="Next book">→</button>
+    </div>
+
+    <div id="tip" hidden></div>
+    <div id="toast" role="status" hidden></div>
+
+    <script type="module" src="./src/app.js"></script>
+</body>
+
+</html>
